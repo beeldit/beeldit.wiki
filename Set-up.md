@@ -134,3 +134,7 @@ y en el pacjage.json cambia los scripts de start, build y test por estos:
 "build": "react-app-rewired build",
 "test": "react-app-rewired test"
 ```
+
+5. Genera los componentes para la estructura de panel:
+
+`npm run plop panel`
