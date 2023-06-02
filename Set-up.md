@@ -25,3 +25,54 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 Core: https://github.com/beeldit/core
 Crud generator: https://github.com/beeldit/crud-generator
 User and access: https://github.com/beeldit/user-and-access
+
+4. Configura los namespaces
+En la raiz del proyecto añade un archivo tsconfig.paths.json con este contenido:
+
+```json
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+        "@react-admin-panel-factory/*": ["./src/modules/react-admin-panel-factory/*"],
+        "@react-users-and-access-factory/*": ["./src/modules/react-users-and-access-factory/*"],
+        "@main/*": ["./src/*"]
+      }
+  },
+}
+```
+
+En el archivo tsconfig.json añadre estas lineas al final del json:
+
+```json
+"exclude": [
+    "src/modules/beeldit/corefactory/plop-templates/*",  
+],
+"extends": "./tsconfig.paths.json"
+```
+
+Instala las siguientes librerias
+
+`npm i react-app-rewired`
+`npm i customize-cra`
+
+Añade el siguiente fichero config-overrides.js en la raiz del proyecto:
+```js
+const { override, addWebpackAlias } = require('customize-cra');
+const path = require('path');
+
+module.exports = override(
+  addWebpackAlias({
+    '@react-admin-panel-factory': path.resolve(__dirname, 'src/modules/react-admin-panel-factory'),
+    '@react-users-and-access-factory': path.resolve(__dirname, 'src/modules/react-users-and-access-factory'),
+    '@main': path.resolve(__dirname, 'src')
+  })
+);
+
+```
+y en el pacjage.json cambia los scripts de start, build y test por estos:
+```
+"start": "react-app-rewired start",
+"build": "react-app-rewired build",
+"test": "react-app-rewired test"
+```
