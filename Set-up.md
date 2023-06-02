@@ -54,6 +54,32 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
+3. Instalar las siguientes librerias 
+
+`npm i react-app-rewired --save`
+`npm i customize-cra --save`
+`npm i react-bootstrap --save`
+`npm i react-router-dom --save`
+
+`npm i @fortawesome/fontawesome-free --save`
+`npm i @fortawesome/fontawesome-svg-core --save`
+`npm i @fortawesome/free-solid-svg-icons --save`
+`npm i @fortawesome/free-solid-svg-icons --save`
+`npm i @fortawesome/react-fontawesome --save`
+`npm i plop --save`
+
+Añadir en el package.json la licencia de fontawesome al final del documento
+`
+"babelMacros": {
+    "fontawesome-svg-core": {
+      "license": "free"
+    }
+  }
+`
+
+Añade este script en el package.json
+`"plop": "plop --plopfile ./src/modules/beeldit/crud-generator/plop-templates/plopfile.js"`
+
 3. Dentro de la carpeta que hemos creado haz clone de los hives de **core**, **Crud generator** y **User and access**
 
 Core: https://github.com/beeldit/core
@@ -87,11 +113,6 @@ En el archivo tsconfig.json añadre estas lineas al final del json:
 ```
 
 Instala las siguientes librerias
-
-`npm i react-app-rewired --save`
-`npm i customize-cra --save`
-`npm i react-bootstrap --save`
-`npm i react-router-dom --save`
 
 Añade el siguiente fichero config-overrides.js en la raiz del proyecto:
 ```js
