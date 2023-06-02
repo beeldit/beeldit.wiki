@@ -1,1 +1,1 @@
-# ¿Para que sirve el core de hive?
+# ¿Para que sirve el hive de core?
