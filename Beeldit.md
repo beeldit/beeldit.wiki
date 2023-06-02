@@ -8,3 +8,6 @@
 * **Users and access**: Hive de autenticación y control de accesos. 
 * **Documental system**: Hive para crear estructura de carpetas y documentos
 * **Coupons**: Hive para crear cupones de descuentos
+
+# ¿Quieres convertirte en nuestro nuevo Beelder?
+Si quieres saber más acerca sobre nuestra macro colmena, continua con la documentación para ver las ventajas que puede conllevar. 
