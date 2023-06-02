@@ -70,8 +70,7 @@ En la raiz del proyecto añade un archivo tsconfig.paths.json con este contenido
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-        "@react-admin-panel-factory/*": ["./src/modules/react-admin-panel-factory/*"],
-        "@react-users-and-access-factory/*": ["./src/modules/react-users-and-access-factory/*"],
+        "@beeldit/*": ["./src/modules/beeldit*"],        
         "@main/*": ["./src/*"]
       }
   },
@@ -89,8 +88,10 @@ En el archivo tsconfig.json añadre estas lineas al final del json:
 
 Instala las siguientes librerias
 
-`npm i react-app-rewired`
-`npm i customize-cra`
+`npm i react-app-rewired --save`
+`npm i customize-cra --save`
+`npm i react-bootstrap --save`
+`npm i react-router-dom --save`
 
 Añade el siguiente fichero config-overrides.js en la raiz del proyecto:
 ```js
