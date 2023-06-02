@@ -5,10 +5,43 @@
 
 `composer create-project laravel/laravel {nombre del proyecto}`
 
-2. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
+2. Instala la libreria jwt-auth
+
+https://jwt-auth.readthedocs.io/en/develop/laravel-installation/
+
+3. Instala la libreria spatie/laravel-permission
+
+[`composer require spatie/laravel-permission`](https://spatie.be/docs/laravel-permission/v5/installation-laravel)
+
+4. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
+5. Dentro de la carpeta que hemos creado haz clone de los hives de **core**, **Crud generator** y **User and access**
+
+Core: https://github.com/beeldit/core-ws.git
+
+Crud generator: https://github.com/beeldit/crud-generator-ws.git
+
+User and access: git@github.com:beeldit/users-and-access-ws.git
+
+6. Configura los namespace
+En el archivo composer.json añade en el array de psr-4 los siguientes elementos:
+```json
+"Beeldit\\Core": "packages/beeldit/core-ws/src",
+"Beeldit\\UsersAndAccess\\": "packages/beeldit/users-and-access-ws/src",            
+"Beeldit\\CrudGenerator\\": "packages/beeldit/crud-generator-ws/src"
+```
+
+7. Añade los providers
+
+En el archivo config/app.php registra estos providers
+
+```php
+Beeldit\Core\CoreServiceProvider::class,
+Beeldit\CrudGenerator\CrudGeneratorServiceProvider::class,
+Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
+```
 
 ## React
 1. Genera tu proyecto React
@@ -22,8 +55,11 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 No olvides añadir esta carpeta en gitignore para que no se versione
 
 3. Dentro de la carpeta que hemos creado haz clone de los hives de **core**, **Crud generator** y **User and access**
+
 Core: https://github.com/beeldit/core
+
 Crud generator: https://github.com/beeldit/crud-generator
+
 User and access: https://github.com/beeldit/user-and-access
 
 4. Configura los namespaces
