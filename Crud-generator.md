@@ -1,0 +1,1 @@
+# ¿Para que sirve el **hive** de **Crud generator**?
