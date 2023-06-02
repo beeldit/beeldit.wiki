@@ -11,7 +11,7 @@ https://jwt-auth.readthedocs.io/en/develop/laravel-installation/
 
 3. Instala la libreria spatie/laravel-permission
 
-[`composer require spatie/laravel-permission`](https://spatie.be/docs/laravel-permission/v5/installation-laravel)
+https://spatie.be/docs/laravel-permission/v5/installation-laravel
 
 4. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
