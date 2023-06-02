@@ -5,7 +5,7 @@
 
 `composer create-project laravel/laravel {nombre del proyecto}`
 
-2. En el proyecto de Laravel, crea en el directorio raiz la carpeta packages/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
+2. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
