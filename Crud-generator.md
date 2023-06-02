@@ -17,6 +17,12 @@ Crear proyecto de laravel
 
 `composer create-project laravel/laravel {nombre del proyecto}`
 
+Crear proyecto de React
+
+`npx create-react-app freelance-job-log --template typescript`
+
+`npm install node-sass`
+
 2. En el proyecto de Laravel, crea en el directorio raiz la carpeta packages/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
