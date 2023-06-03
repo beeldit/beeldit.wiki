@@ -67,6 +67,12 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 `npm i @fortawesome/free-solid-svg-icons --save`
 `npm i @fortawesome/react-fontawesome --save`
 `npm i plop --save`
+`npm i @rjsf/validator-ajv8 --save`
+`npm i @rjsf/utils --save`
+`npm i react-dropzone --save`
+`npm i i18next --save`
+`
+
 
 Añadir en el package.json la licencia de fontawesome al final del documento
 `
