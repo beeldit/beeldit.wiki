@@ -123,7 +123,7 @@ En la raiz del proyecto añade un archivo tsconfig.paths.json con este contenido
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-        "@beeldit/*": ["./src/modules/beeldit*"],        
+        "@beeldit/*": ["./src/modules/beeldit(*"],        
         "@main/*": ["./src/*"]
       }
   },
@@ -147,9 +147,8 @@ const { override, addWebpackAlias } = require('customize-cra');
 const path = require('path');
 
 module.exports = override(
-  addWebpackAlias({
-    '@react-admin-panel-factory': path.resolve(__dirname, 'src/modules/react-admin-panel-factory'),
-    '@react-users-and-access-factory': path.resolve(__dirname, 'src/modules/react-users-and-access-factory'),
+  addWebpackAlias({    
+    '@beeldit': path.resolve(__dirname, 'src/modules/beeldit'),
     '@main': path.resolve(__dirname, 'src')
   })
 );
