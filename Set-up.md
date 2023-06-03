@@ -57,24 +57,41 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 3. Instalar las siguientes librerias 
 
 `npm i react-app-rewired --save`
+
 `npm i customize-cra --save`
+
 `npm i react-bootstrap --save`
+
 `npm i react-router-dom --save`
 
 `npm i @fortawesome/fontawesome-free --save`
+
 `npm i @fortawesome/fontawesome-svg-core --save`
+
 `npm i @fortawesome/free-solid-svg-icons --save`
+
 `npm i @fortawesome/free-solid-svg-icons --save`
+
 `npm i @fortawesome/react-fontawesome --save`
+
 `npm i plop --save`
+
 `npm i @rjsf/validator-ajv8 --save`
+
 `npm i @rjsf/utils --save`
+
 `npm i react-dropzone --save`
+
 `npm i i18next --save`
+
 `npm i react-select --save`
+
 `npm i moment --save`
+
 `npm i react-i18next --save`
+
 `npm i @rjsf/core --save`
+
 `npm i axios --save`
 
 
