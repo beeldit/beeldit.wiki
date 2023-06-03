@@ -161,6 +161,11 @@ y en el pacjage.json cambia los scripts de start, build y test por estos:
 "test": "react-app-rewired test"
 ```
 
-5. Genera los componentes para la estructura de panel:
+5. Otros
+Añade en las opciones de compilación de tsconfig.json la siguiente linea:
+
+`"downlevelIteration": true`
+
+6. Genera los componentes para la estructura de panel:
 
 `npm run plop panel`
