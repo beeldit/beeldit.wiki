@@ -71,7 +71,7 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 `npm i @rjsf/utils --save`
 `npm i react-dropzone --save`
 `npm i i18next --save`
-`
+`npm i react-select --save`
 
 
 Añadir en el package.json la licencia de fontawesome al final del documento
