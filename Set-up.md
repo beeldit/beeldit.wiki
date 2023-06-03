@@ -72,6 +72,10 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 `npm i react-dropzone --save`
 `npm i i18next --save`
 `npm i react-select --save`
+`npm i moment --save`
+`npm i react-i18next --save`
+`npm i @rjsf/core --save`
+`npm i axios --save`
 
 
 Añadir en el package.json la licencia de fontawesome al final del documento
@@ -113,7 +117,7 @@ En el archivo tsconfig.json añadre estas lineas al final del json:
 
 ```json
 "exclude": [
-    "src/modules/beeldit/corefactory/plop-templates/*",  
+    "@beeldit/crud-generator/plop-templates/*",
 ],
 "extends": "./tsconfig.paths.json"
 ```
