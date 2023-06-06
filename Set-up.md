@@ -96,6 +96,8 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 
 `npm i axios --save`
 
+`npm i bootstrap --save`
+
 
 Añadir en el package.json la licencia de fontawesome al final del documento
 `
@@ -161,6 +163,7 @@ y en el package.json cambia los scripts de start, build y test por estos:
 "start": "react-app-rewired start",
 "build": "react-app-rewired build",
 "test": "react-app-rewired test"
+"build-css": "node-sass src/scss -o src/css",
 "watch-css": "npm run build-css && node-sass src/scss -o src/css --watch --recursive",
 ```
 
