@@ -19,6 +19,7 @@ return [
     ],
     'role_groups' => [
         'admin' => [
+            'all_menu_entries', // Needed for manage the menu entries
             'admin_users',
             'admin_modules', // Needed for the crud generator module
             'admin_module_models', // Needed for the crud generator module
@@ -28,6 +29,8 @@ return [
         ],
     ],
     'groups' => [
+        'all_menu_entries' => [ // For the moment we keep empty
+        ],
         'users_admin' => [
             'users.show',
             'users.index',
@@ -109,4 +112,5 @@ public function run(): void
         ]);
     }
 ```
-* Ejecutar php artisan migrate
+* Ejecutar `php artisan migrate --seed`
+* En front ejecutar `npm start`e ir a la url: http://localhost:3000/login y entramos con las credenciales que hemos creado con el seeder
