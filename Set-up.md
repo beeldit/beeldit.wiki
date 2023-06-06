@@ -156,11 +156,12 @@ module.exports = override(
 );
 
 ```
-y en el pacjage.json cambia los scripts de start, build y test por estos:
+y en el package.json cambia los scripts de start, build y test por estos:
 ```
 "start": "react-app-rewired start",
 "build": "react-app-rewired build",
 "test": "react-app-rewired test"
+"watch-css": "npm run build-css && node-sass src/scss -o src/css --watch --recursive",
 ```
 
 5. Otros
