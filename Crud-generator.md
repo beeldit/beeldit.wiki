@@ -19,3 +19,7 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 ## Models
 
+En este listado tendremos todos los modelos creados en la aplicación.
+Para crear un modelo nuevo solo tenemos que meter obligatoriamente el nombre de la clase. El módulo asociado es opcional ya que se puede querer crear modelos en la raiz del proyecto.
+Una vez creado lo veremos en la tabla y tendremos la opción de publicar. Publicar un modelo significa que se va a crear en laravel y en react la estructura necesaria para empezar a desarrollar todo el crud para ese modelo. Los campos del formulario de publicación son para indicar la ruta del proyecto react y laravel donde se quieren crear el crud del módulo. Si lo dejamos vacío cogerá por defecto los valores configurados en el config de laravel llamado crud-generator.
+
