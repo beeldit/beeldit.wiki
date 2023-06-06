@@ -48,7 +48,7 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 
 `npx create-react-app freelance-job-log --template typescript`
 
-`npm install node-sass`
+`npm install node-sass --save-dev`
 
 2. En el proyecto de React, crea dentro de src la carpeta packages/beeldit (En un futuro se podrá hacer mediante npm) y clona el repositorio de front
 
@@ -56,9 +56,11 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 
 3. Instalar las siguientes librerias 
 
-`npm i react-app-rewired --save`
+`npm i react-app-rewired --save-dev`
 
-`npm i customize-cra --save`
+`npm i customize-cra --save-dev`
+
+`npm i env-cmd --save-dev`
 
 `npm i react-bootstrap --save`
 
@@ -74,7 +76,7 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 
 `npm i @fortawesome/react-fontawesome --save`
 
-`npm i plop --save`
+`npm i plop --save-dev`
 
 `npm i @rjsf/validator-ajv8 --save`
 
