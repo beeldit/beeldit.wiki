@@ -8,6 +8,7 @@ Este hive te provee de varias cosas:
 
 ## ¿Como usarlo?
 
+* Seguir instrucciones de [Setup](https://github.com/beeldit/beeldit/wiki/Set-up)
 * Crear en la carpeta config un nuevo fichero llamado roles donde configuraremos los roles y privilegis.
 Este puede ser un ejemplo de fichero:
 ```
@@ -108,3 +109,4 @@ public function run(): void
         ]);
     }
 ```
+* Ejecutar php artisan migrate
