@@ -5,3 +5,106 @@ Este hive te provee de varias cosas:
 * Gestión de roles y permisos
 * Pantalla de login
 * Panel de administrador con gestión de usuarios
+
+## ¿Como usarlo?
+
+* Crear en la carpeta config un nuevo fichero llamado roles donde configuraremos los roles y privilegis.
+Este puede ser un ejemplo de fichero:
+```
+<?php
+return [
+    'roles' => [
+        'admin',
+    ],
+    'role_groups' => [
+        'admin' => [
+            'admin_users',
+            'admin_modules', // Needed for the crud generator module
+            'admin_module_models', // Needed for the crud generator module
+            'admin_tables', // Needed for the crud generator module
+            'admin_forms', // Needed for the crud generator module
+            'admin_listings', // Needed for the crud generator module
+        ],
+    ],
+    'groups' => [
+        'users_admin' => [
+            'users.show',
+            'users.index',
+            'users.store',
+            'users.update',
+            'users.destroy',
+        ],
+        'admin_modules' => [
+            'modules.show',
+            'modules.index',
+            'modules.store',
+            'modules.update',
+            'modules.destroy',
+        ],
+        'admin_module_models' => [
+            'module_models.show',
+            'module_models.index',
+            'module_models.store',
+            'module_models.update',
+            'module_models.destroy',
+            'module_models.publish',
+        ],
+        'admin_tables' => [
+            'tables.show',
+            'tables.index',
+            'tables.store',
+            'tables.update',
+            'tables.destroy',
+        ],
+        'admin_forms' => [
+            'forms.show',
+            'forms.index',
+            'forms.store',
+            'forms.update',
+            'forms.destroy',
+        ],
+        'admin_listings' => [
+            'listings.show',
+            'listings.index',
+            'listings.store',
+            'listings.update',
+            'listings.destroy',
+        ],
+    ]
+];
+```
+* En laravel crea un seeder para crear almenos un usuario de tipo administrador
+* En laravel crear un seeder como este para que se le asigne el role al usuario creado
+```
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+use LaravelUsersAndAccessFactory\Models\User;
+
+class RoleSeeder extends Seeder
+{
+    /**
+     * Run the database seeds.
+     */
+    public function run(): void
+    {
+        $admin = User::find(1);
+        $admin->assignRole('admin');
+    }
+}
+```
+* Añadir en el DatabaseSeeder, la ejecución del seeder de usuario, el comando para generar roles y privilegios y el seeder para añadir los roles al usuario
+```
+public function run(): void
+    {
+        $this->call([
+            UserSeeder::class,            
+        ]);
+        Artisan::call('laravel-api-factory:roles');
+        $this->call([
+            RoleSeeder::class,
+        ]);
+    }
+```
