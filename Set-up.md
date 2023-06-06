@@ -68,6 +68,9 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
     ],
 ```
 
+9. En los middlewareAliases del fichero app/Http/Kernel.php añadir 
+`'enableQueryScopeMiddleware' => \LaravelApiFactory\Middlewares\EnableQueryScopeMiddleware::class`
+
 ## React
 1. Genera tu proyecto React
 
