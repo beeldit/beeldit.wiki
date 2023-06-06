@@ -12,3 +12,9 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 # ¿Como usar el **hive** de **Crud generator**?
 
 1. Inicializa tus proyectos segun las instrucciones: https://github.com/beeldit/beeldit/wiki/Set-up
+2. Tras hacer login en el sistema veremos en el menú varias secciones que nos ayudarán a crear los nuevos módulos y modelos que necesitemos para nuestro sistema.
+
+## Modules
+
+## Models
+
