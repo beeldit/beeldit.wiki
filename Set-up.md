@@ -13,6 +13,10 @@ https://jwt-auth.readthedocs.io/en/develop/laravel-installation/
 
 https://spatie.be/docs/laravel-permission/v5/installation-laravel
 
+4. Instalar libreria spatie/log-activities
+
+https://spatie.be/docs/laravel-activitylog/v4/installation-and-setup
+
 4. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
