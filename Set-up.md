@@ -175,3 +175,7 @@ Añade en las opciones de compilación de tsconfig.json la siguiente linea:
 6. Genera los componentes para la estructura de panel:
 
 `npm run plop panel`
+
+7. Añadir en la raiz del proyecto un fichero .env con la ruta del back:
+
+REACT_APP_API_URL=http://localhost/freelance-job-log-ws/public/api/v1
