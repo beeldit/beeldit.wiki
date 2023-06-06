@@ -43,6 +43,27 @@ Beeldit\CrudGenerator\CrudGeneratorServiceProvider::class,
 Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 ```
 
+8. En el archivo auth.php cambiar defaults.guard, el  guards y el providdr.users.model de la siguiente manera:
+```
+'defaults' => [
+        'guard' => 'api',
+        'passwords' => 'users',
+    ],
+ 'guards' => [
+        'api' => [
+            'driver' => 'jwt',
+            'provider' => 'users',
+            'hash' => false,
+        ],
+    ],
+'providers' => [
+        'users' => [
+            'driver' => 'eloquent',
+            'model' => Beeldit\UsersAndAccess\Models\User::class,
+        ],
+    ],
+```
+
 ## React
 1. Genera tu proyecto React
 
