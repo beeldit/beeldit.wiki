@@ -19,12 +19,15 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 `sudo php artisan queue:work --queue=high,default`
 6. Añadir en AuthServiceProvider `$this->registerPolicies();` dentro del boot()
 7. Añadir lineas de reemplazo:
-api.php
+
+**api.php**
 
 `/**<newRoutes>*/`  <= donde quieras que se inyecten las nuevas rutas
 
-Providers/AuthServiceProvider.php
+**Providers/AuthServiceProvider.php**
+
 `/**<newImports>*/`<= debajo de la última importación
+
 /**<newPolicies>*/ <= debajo del último registro de policies
 
 
