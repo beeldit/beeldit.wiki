@@ -26,9 +26,9 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 **Providers/AuthServiceProvider.php**
 
-`/**<newImports>*/`<= debajo de la última importación
+`/**<newImports>*/` <= debajo de la última importación
 
-/**<newPolicies>*/ <= debajo del último registro de policies
+`/**<newPolicies>*/` <= debajo del último registro de policies
 
 
 
