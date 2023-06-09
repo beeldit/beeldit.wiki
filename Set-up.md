@@ -194,6 +194,7 @@ y en el package.json cambia los scripts de start, build y test por estos:
 "build": "react-app-rewired build",
 "test": "react-app-rewired test"
 "build-css": "node-sass src/scss -o src/css",
+"plop": "plop --plopfile ./src/modules/beeldit/crud-generator/plop-templates/plopfile.js",
 "watch-css": "npm run build-css && node-sass src/scss -o src/css --watch --recursive",
 ```
 
