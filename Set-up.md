@@ -72,6 +72,7 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 `'enableQueryScopeMiddleware' => \Beeldit\Core\Middlewares\EnableQueryScopeMiddleware::class,`
 
 10. Configurar Laravel para funcionar con queues
+https://laravel.com/docs/10.x/queues#driver-prerequisites
 
 ## React
 1. Genera tu proyecto React
