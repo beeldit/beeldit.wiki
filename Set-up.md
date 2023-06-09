@@ -32,7 +32,7 @@ User and access: git@github.com:beeldit/users-and-access-ws.git
 6. Configura los namespace
 En el archivo composer.json añade en el array de psr-4 los siguientes elementos:
 ```json
-"Beeldit\\Core": "packages/beeldit/core-ws/src",
+"Beeldit\\Core\\": "packages/beeldit/core-ws/src",
 "Beeldit\\UsersAndAccess\\": "packages/beeldit/users-and-access-ws/src",            
 "Beeldit\\CrudGenerator\\": "packages/beeldit/crud-generator-ws/src"
 ```
