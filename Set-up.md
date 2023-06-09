@@ -168,7 +168,7 @@ En el archivo tsconfig.json añadre estas lineas al final del json:
 
 ```json
 "exclude": [
-    "@beeldit/crud-generator/plop-templates/*",
+    "src/modules/beeldit/crud-generator/plop-templates/*",
 ],
 "extends": "./tsconfig.paths.json"
 ```
