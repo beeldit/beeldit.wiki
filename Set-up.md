@@ -69,7 +69,7 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 ```
 
 9. En los middlewareAliases del fichero app/Http/Kernel.php añadir 
-`'enableQueryScopeMiddleware' => \LaravelApiFactory\Middlewares\EnableQueryScopeMiddleware::class`
+`'enableQueryScopeMiddleware' => Beeldit\Core\Middlewares\EnableQueryScopeMiddleware::class,`
 
 10. Configurar Laravel para funcionar con queues
 
