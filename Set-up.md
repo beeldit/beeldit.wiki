@@ -157,7 +157,7 @@ En la raiz del proyecto añade un archivo tsconfig.paths.json con este contenido
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-        "@beeldit/*": ["./src/modules/beeldit(*"],        
+        "@beeldit/*": ["./src/modules/beeldit/*"],        
         "@main/*": ["./src/*"]
       }
   },
