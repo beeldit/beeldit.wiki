@@ -17,11 +17,15 @@ https://spatie.be/docs/laravel-permission/v5/installation-laravel
 
 https://spatie.be/docs/laravel-activitylog/v4/installation-and-setup
 
-4. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
+5. Instalar librería spatie/media
+
+https://spatie.be/docs/laravel-medialibrary/v10/installation-setup
+
+6. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
-5. Dentro de la carpeta que hemos creado haz clone de los hives de **core**, **Crud generator** y **User and access**
+7. Dentro de la carpeta que hemos creado haz clone de los hives de **core**, **Crud generator** y **User and access**
 
 Core: https://github.com/beeldit/core-ws.git
 
@@ -29,7 +33,7 @@ Crud generator: https://github.com/beeldit/crud-generator-ws.git
 
 User and access: git@github.com:beeldit/users-and-access-ws.git
 
-6. Configura los namespace
+8. Configura los namespace
 En el archivo composer.json añade en el array de psr-4 los siguientes elementos:
 ```json
 "Beeldit\\Core\\": "packages/beeldit/core-ws/src",
@@ -37,7 +41,7 @@ En el archivo composer.json añade en el array de psr-4 los siguientes elementos
 "Beeldit\\CrudGenerator\\": "packages/beeldit/crud-generator-ws/src"
 ```
 
-7. Añade los providers
+9. Añade los providers
 
 En el archivo config/app.php registra estos providers
 
@@ -47,7 +51,7 @@ Beeldit\CrudGenerator\CrudGeneratorServiceProvider::class,
 Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 ```
 
-8. En el archivo auth.php cambiar defaults.guard, el  guards y el providdr.users.model de la siguiente manera:
+10. En el archivo auth.php cambiar defaults.guard, el  guards y el providdr.users.model de la siguiente manera:
 ```
 'defaults' => [
         'guard' => 'api',
@@ -68,10 +72,10 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
     ],
 ```
 
-9. En los middlewareAliases del fichero app/Http/Kernel.php añadir 
+11. En los middlewareAliases del fichero app/Http/Kernel.php añadir 
 `'enableQueryScopeMiddleware' => \Beeldit\Core\Middlewares\EnableQueryScopeMiddleware::class,`
 
-10. Configurar Laravel para funcionar con queues
+12. Configurar Laravel para funcionar con queues
 https://laravel.com/docs/10.x/queues#driver-prerequisites
 
 ## React
