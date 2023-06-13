@@ -133,6 +133,8 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 
 `npm i bootstrap --save`
 
+`npm i react-quill --save`
+
 
 Añadir en el package.json la licencia de fontawesome al final del documento
 `
