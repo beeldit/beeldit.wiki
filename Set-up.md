@@ -21,7 +21,7 @@ https://spatie.be/docs/laravel-activitylog/v4/installation-and-setup
 
 https://spatie.be/docs/laravel-medialibrary/v10/installation-setup
 
-6. En el proyecto de Laravel, crea en el directorio raiz la carpeta modules/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
+6. En el proyecto de Laravel, crea en el directorio raiz la carpeta packages/beeldit (En un futuro se podrá hacer mediante composer) y clona el repositorio de back.
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
