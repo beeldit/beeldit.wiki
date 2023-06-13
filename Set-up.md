@@ -85,7 +85,7 @@ https://laravel.com/docs/10.x/queues#driver-prerequisites
 
 `npm install node-sass --save-dev`
 
-2. En el proyecto de React, crea dentro de src la carpeta packages/beeldit (En un futuro se podrá hacer mediante npm) y clona el repositorio de front
+2. En el proyecto de React, crea dentro de src la carpeta modules/beeldit (En un futuro se podrá hacer mediante npm) y clona el repositorio de front
 
 No olvides añadir esta carpeta en gitignore para que no se versione
 
