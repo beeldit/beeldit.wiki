@@ -44,3 +44,26 @@ En este listado tendremos todos los modelos creados en la aplicación.
 Para crear un modelo nuevo solo tenemos que meter obligatoriamente el nombre de la clase. El módulo asociado es opcional ya que se puede querer crear modelos en la raiz del proyecto. Si lo rellenamos el modelo de Laravel se generará segun lo explicado en el apartado de Modules
 Una vez creado lo veremos en la tabla y tendremos la opción de publicar. Publicar un modelo significa que se va a crear en laravel y en react la estructura necesaria para empezar a desarrollar todo el crud para ese modelo. Los campos del formulario de publicación son para indicar la ruta del proyecto react y laravel donde se quieren crear el crud del módulo. Si lo dejamos vacío cogerá por defecto los valores configurados en el config de laravel llamado crud-generator.
 
+## ¿Como crear un nuevo crud?
+
+Una vez que hemos publicado el modelo, estos serían los pasos a seguir:
+
+### Creación de la migración
+
+En un futuro esto se generará con el comando
+De momento se puede hacer uso de 
+- php artisan make:migration
+- se rellena los campos
+- php artisan migrate 
+
+### Configuración del config
+
+¿Que pasa si se queda vacío el select?
+
+### Implementación de las reglas de los requests
+
+### Implementación del policy
+
+### Ejecutar comando para asignar roles
+
+### Probar en postman
