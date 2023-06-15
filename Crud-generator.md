@@ -48,7 +48,9 @@ Una vez creado lo veremos en la tabla y tendremos la opción de publicar. Public
 
 Una vez que hemos publicado el modelo, estos serían los pasos a seguir:
 
-### Creación de la migración
+## En back
+
+#### Creación de la migración
 
 En un futuro esto se generará con el comando
 De momento se puede hacer uso de 
@@ -56,14 +58,31 @@ De momento se puede hacer uso de
 - se rellena los campos
 - php artisan migrate 
 
-### Configuración del config
+#### Configuración del config
 
 ¿Que pasa si se queda vacío el select?
 
-### Implementación de las reglas de los requests
+#### Implementación de las reglas de los requests
 
-### Implementación del policy
+#### Implementación del policy
 
-### Ejecutar comando para asignar roles
+#### Ejecutar comando para asignar roles
 
-### Probar en postman
+#### Probar en postman
+
+### En front
+
+- Añadimos las propiedades del modelo en el modelo creado en la carpeta modules/{nombre_del_modelo}/models
+
+- Nos vamos al fichero modules/{nombre_del_modelo}/tableConfig
+
+- En las columnas añadimos tantas columnas como queramos. Los parametros son:
+
+* name: nombre de la columna (no tiene efecto)
+* label: label que se mostrará en la columna
+* key: el path de acceso al objeto. Se puede acceder a propiedades de array mediante dot notation
+
+- Nos vamos a la carpeta components, al fichero de formulario y modificamos el esquema con los campos que queremos mostrar en el formulario.
+Usa una librería para crear el schema: https://rjsf-team.github.io/react-jsonschema-form/docs/
+
+- En panel-components añadir una ruta nueva en el items y en el Routes
