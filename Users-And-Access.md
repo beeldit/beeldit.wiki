@@ -26,7 +26,7 @@ return [
             'admin_tables', // Needed for the crud generator module
             'admin_forms', // Needed for the crud generator module
             'admin_listings', // Needed for the crud generator module
-            /**<newPermissionGroup>*/ // Dont touch nor remove
+            /**<newPermissionGroup>**/ // Dont touch nor remove
         ],
     ],
     'groups' => [
@@ -75,7 +75,7 @@ return [
             'listings.update',
             'listings.destroy',
         ],
-        /**<newPermissions>*/ // Dont touch nor remove
+        /**<newPermissions>**/ // Dont touch nor remove
     ]
 ];
 ```
