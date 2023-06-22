@@ -22,13 +22,13 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 **api.php**
 
-`/**<newRoutes>*/`  <= donde quieras que se inyecten las nuevas rutas
+`/**<newRoutes>**/`  <= donde quieras que se inyecten las nuevas rutas
 
 **Providers/AuthServiceProvider.php**
 
-`/**<newImports>*/` <= debajo de la última importación
+`/**<newImports>**/` <= debajo de la última importación
 
-`/**<newPolicies>*/` <= debajo del último registro de policies
+`/**<newPolicies>**/` <= debajo del último registro de policies
 
 
 
