@@ -135,6 +135,10 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 
 `npm i react-quill --save`
 
+`npm i pluralize --save`
+
+`npm i mysql2 --save`
+
 
 Añadir en el package.json la licencia de fontawesome al final del documento
 `
