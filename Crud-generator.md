@@ -12,9 +12,7 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 # ¿Como usar el **hive** de **Crud generator**?
 
 1. Inicializa tus proyectos segun las instrucciones: https://github.com/beeldit/beeldit/wiki/Set-up
-2. Publicar la configuración mediante `php artisan vendor:publish` (Tendrás que seleccionar el paquete de crud generator)
 3. Tras hacer login en el sistema veremos en el menú varias secciones que nos ayudarán a crear los nuevos módulos y modelos que necesitemos para nuestro sistema.
-4. Añade en el .env la variable CRUD_GENERATOR_USER con el usuario de tu sesión de linux
 5. Ejecuta el comando para correr las queues con sudo 
 `sudo php artisan queue:work --queue=high,default`
 6. Añadir en AuthServiceProvider `$this->registerPolicies();` dentro del boot()
