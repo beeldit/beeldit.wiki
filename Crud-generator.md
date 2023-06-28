@@ -48,6 +48,8 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 `"plop": "plop --plopfile ./packages/beeldit/crud-generator-ws/js/plop-templates/plopfile.js"`
 
+10. Asegurarse que el packages.json del back no tiene type: "module"
+
 ## Modules
 
 En este listado tendremos todos los módulos creados en la aplicación. Los módulos los usaremos para crear paquetes con modelos que queramos que no estén en la raíz del proyecto. 
