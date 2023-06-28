@@ -28,6 +28,19 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 `/**<newPolicies>**/` <= debajo del último registro de policies
 
+8. Instalar las siguientes librerias npm:
+
+`npm i he --save`
+
+`npm i lodash --save`
+
+`npm i moment --save`
+
+`npm i mysql2 --save`
+
+`npm i plop --save`
+
+`npm i pluralize --save`
 
 
 ## Modules
