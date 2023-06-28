@@ -48,14 +48,6 @@ Una vez que hemos publicado el modelo, estos serían los pasos a seguir:
 
 ## En back
 
-#### Creación de la migración
-
-En un futuro esto se generará con el comando
-De momento se puede hacer uso de 
-- php artisan make:migration
-- se rellena los campos
-- php artisan migrate 
-
 #### Configuración del config
 
 ¿Que pasa si se queda vacío el select?
