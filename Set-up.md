@@ -138,6 +138,8 @@ No olvides añadir esta carpeta en gitignore para que no se versione
 `npm i pluralize --save`
 
 `npm i mysql2 --save`
+ 
+`npm i @rjsf/bootstrap-4 --save --force`
 
 
 Añadir en el package.json la licencia de fontawesome al final del documento
