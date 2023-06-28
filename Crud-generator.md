@@ -28,7 +28,7 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 `/**<newPolicies>**/` <= debajo del último registro de policies
 
-8. Instalar las siguientes librerias npm:
+8. Instalar las siguientes librerias npm en back:
 
 `npm i he --save`
 
@@ -42,6 +42,9 @@ Pero nuestras abejas solo pondrán la semilla del que será tu nuevo software. U
 
 `npm i pluralize --save`
 
+9. Añadir comando en los scrips del packages.json del back
+
+`"plop": "plop --plopfile ./packages/beeldit/crud-generator-ws/js/plop-templates/plopfile.js"`
 
 ## Modules
 
