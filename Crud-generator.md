@@ -96,3 +96,18 @@ Una vez que hemos publicado el modelo, estos serían los pasos a seguir:
 Usa una librería para crear el schema: https://rjsf-team.github.io/react-jsonschema-form/docs/
 
 - En panel-components añadir una ruta nueva en el items y en el Routes
+
+#### Tablas
+
+#### Formularios
+
+#### Listados
+
+#### Acciones
+
+Tipos de acciones que podemos querer añadir:
+- Acción con formulario
+- Acción con con confirmación
+
+
+#### Campos
