@@ -187,8 +187,6 @@ En el archivo tsconfig.json añadre estas lineas al final del json:
 "extends": "./tsconfig.paths.json"
 ```
 
-Instala las siguientes librerias
-
 Añade el siguiente fichero config-overrides.js en la raiz del proyecto:
 ```js
 const { override, addWebpackAlias } = require('customize-cra');
@@ -206,7 +204,7 @@ y en el package.json cambia los scripts de start, build y test por estos:
 ```
 "start": "react-app-rewired start",
 "build": "react-app-rewired build",
-"test": "react-app-rewired test"
+"test": "react-app-rewired test",
 "build-css": "node-sass src/scss -o src/css",
 "plop": "plop --plopfile ./src/modules/beeldit/crud-generator/plop-templates/plopfile.js",
 "watch-css": "npm run build-css && node-sass src/scss -o src/css --watch --recursive",
