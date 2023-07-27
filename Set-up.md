@@ -78,6 +78,22 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 12. Configurar Laravel para funcionar con queues
 https://laravel.com/docs/10.x/queues#driver-prerequisites
 
+13. Añadir librerías al package.json
+`
+"dotenv": "^16.3.1",
+"he": "^1.2.0",
+"lodash": "^4.17.21",
+"moment": "^2.29.4",
+"mysql2": "^3.4.2",
+"npx": "^10.2.2",
+"plop": "^3.1.2",
+"pluralize": "^8.0.0"
+`
+
+14. Añadir comando plop en los scripts del package.json
+
+`plop": "plop --plopfile ./packages/beeldit/crud-generator-ws/js/plop-templates/plopfile.js`
+
 ## React
 1. Genera tu proyecto React
 
