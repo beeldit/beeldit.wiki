@@ -79,6 +79,7 @@ Beeldit\UsersAndAccess\UsersAndAccessServiceProvider::class
 https://laravel.com/docs/10.x/queues#driver-prerequisites
 
 13. Cambiar el package.json
+
 ```
 {
     "scripts": {
@@ -103,6 +104,7 @@ https://laravel.com/docs/10.x/queues#driver-prerequisites
         "pluralize": "^8.0.0"
     }
 }
+
 ```
 
 ## React
