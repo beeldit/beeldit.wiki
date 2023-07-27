@@ -16,17 +16,16 @@ Este puede ser un ejemplo de fichero:
 return [
     'roles' => [
         'admin',
+        'pharmacy',
+        'commercial',
     ],
     'role_groups' => [
         'admin' => [
-            'all_menu_entries', // Needed for manage the menu entries
-            'admin_users',
-            'admin_modules', // Needed for the crud generator module
-            'admin_module_models', // Needed for the crud generator module
-            'admin_tables', // Needed for the crud generator module
-            'admin_forms', // Needed for the crud generator module
-            'admin_listings', // Needed for the crud generator module
-            /**<newPermissionGroup>**/ // Dont touch nor remove
+            'users_admin',
+        ],
+        'pharmacy' => [
+        ],
+        'commercial' => [
         ],
     ],
     'groups' => [
@@ -38,42 +37,6 @@ return [
             'users.store',
             'users.update',
             'users.destroy',
-        ],
-        'admin_modules' => [
-            'modules.show',
-            'modules.index',
-            'modules.store',
-            'modules.update',
-            'modules.destroy',
-        ],
-        'admin_module_models' => [
-            'module_models.show',
-            'module_models.index',
-            'module_models.store',
-            'module_models.update',
-            'module_models.destroy',
-            'module_models.publish',
-        ],
-        'admin_tables' => [
-            'tables.show',
-            'tables.index',
-            'tables.store',
-            'tables.update',
-            'tables.destroy',
-        ],
-        'admin_forms' => [
-            'forms.show',
-            'forms.index',
-            'forms.store',
-            'forms.update',
-            'forms.destroy',
-        ],
-        'admin_listings' => [
-            'listings.show',
-            'listings.index',
-            'listings.store',
-            'listings.update',
-            'listings.destroy',
         ],
         /**<newPermissions>**/ // Dont touch nor remove
     ]
