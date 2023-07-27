@@ -92,7 +92,7 @@ https://laravel.com/docs/10.x/queues#driver-prerequisites
 
 14. Añadir comando plop en los scripts del package.json
 
-`plop": "plop --plopfile ./packages/beeldit/crud-generator-ws/js/plop-templates/plopfile.js`
+`"plop": "plop --plopfile ./packages/beeldit/crud-generator-ws/js/plop-templates/plopfile.js`
 
 ## React
 1. Genera tu proyecto React
